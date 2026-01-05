@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE-edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Link boxicons for icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Link Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <header class="logo">
+        <nav class="navbar section-content">
+            <a href="hmpg.html" class="nav-logo">
+                <h2 class="logo-text">☕ Coffee</h2>
+            </a>
+            <ul class="nav-menu">
+                <button id="menu-close-button" class="fas fa-times"></button>
+
+                <li class="nav-item">
+                    <a href="hmpg.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="hmpg.html#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="hmpg.html#menu" class="nav-link">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a href="hmpg.html#testimonials" class="nav-link">Testimonials</a>
+                </li>
+                <li class="nav-item">
+                    <a href="hmpg.html#gallery" class="nav-link">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="hmpg.html#contact" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="login.html" class="nav-link">Login</a>
+                </li>
+            </ul>
+
+            <button id="menu-open-button" class="fas fa-bars"></button>
+        </nav>
+    </header>
+
+    <!-- Login form -->
+    <div class="wrapper">
+        <form class="login">
+            <h1 class="login-title">Login</h1>
+            <div class="input-box">
+                <input type="text" placeholder="Username / Email" required>
+                <i class='bx bxs-user'></i>
+            </div>
+            <div class="input-box">
+                <input type="password" placeholder="Password" required>
+                <i class='bx bxs-lock-open-alt'></i>
+            </div>
+
+            <div class="remember-forget">
+                <label><input type="checkbox">Remember me</label>
+                <a href="#" class="forget-password">Forget password?</a>
+            </div>
+
+            <button type="submit" class="btn" id="signin">Login</button>
+
+            <div class="register-link">
+                <p>Don't have an account? <a href="register.html" class="register">Register</a></p>
+            </div>
+        </form>
+    </div>
+
+    <!-- linking custom script  -->
+    <script src="script.js"></script>
+</body>
+</html>
